@@ -3,9 +3,9 @@ requires = ["setuptools", "setuptools-scm"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "project-name-here"
+name = "SRNFWI"
 authors = [
-    {name = "Full Name", email = "first.lastname@kaust.edu.sa"},
+    {name = "Full Name", email = "xinru.mu@kaust.edu.sa"},
 ]
 description = "Short description here"
 readme = "README.md"
