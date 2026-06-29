@@ -1,6 +1,6 @@
 ![LOGO](https://github.com/DeepWave-Kaust/SRNFWI-dev/blob/main/asset/logo.png)
 
-Reproducible material for **Full-waveform inversion with integrated seismic data processing via a shared representation network - Xinru Mu, Omar M. Saad and Tariq Alkhalifah.**
+Reproducible material for **Full-waveform inversion and beyond: Customizable loss functions via a shared representation network for unified inversion and data processing - Xinru Mu, Omar M. Saad and Tariq Alkhalifah.**
 
 # Project structure
 This repository is organized as follows:
@@ -36,4 +36,4 @@ conda activate SRNFWI
 **Disclaimer:** All experiments have been carried on a Intel(R) Xeon(R) Silver 4316 CPU @ 2.30GHz equipped with a single NVIDIA A100 GPU. Different environment configurations may be required for different combinations of workstation and GPU.
 
 ## Cite us 
-DW0132 - Xinru Mu, Omar M. Saad and Tariq Alkhalifah. (2026) Full-waveform inversion with integrated seismic data processing via a shared representation network.
+DW0132 - Xinru Mu, Omar M. Saad and Tariq Alkhalifah. (2026) Full-waveform inversion and beyond: Customizable loss functions via a shared representation network for unified inversion and data processing.
