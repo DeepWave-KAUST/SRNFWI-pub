@@ -34,4 +34,4 @@ conda activate SRNFWI
 **Disclaimer:** All experiments have been carried on a Intel(R) Xeon(R) Silver 4316 CPU @ 2.30GHz equipped with a single NVIDIA A100 GPU. Different environment configurations may be required for different combinations of workstation and GPU.
 
 ## Cite us 
-Xinru Mu, Omar M. Saad and Tariq Alkhalifah. (2026) A New Paradigm for Full-Waveform Inversion: Shared Representation Learning Framework for Integrated Inversion and Data Processing.
+Xinru Mu, Omar M. Saad and Tariq Alkhalifah. (2026), A New Paradigm for Full-Waveform Inversion: Shared Representation Learning Framework for Integrated Inversion and Data Processing.
